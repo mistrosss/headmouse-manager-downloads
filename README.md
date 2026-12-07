@@ -2,16 +2,16 @@
 
 Här publiceras installationsfiler för HeadMouse Manager för Windows.
 
-**Senaste version: [HeadMouse Manager 1.2.6](https://github.com/mistrosss/headmouse-manager-downloads/releases/tag/v1.2.6)**
+**Senaste version: [HeadMouse Manager 1.2.7](https://github.com/mistrosss/headmouse-manager-downloads/releases/tag/v1.2.7)**
 
-- [Ladda ner installationsfilen för Windows x64](https://github.com/mistrosss/headmouse-manager-downloads/releases/download/v1.2.6/HeadMouseManager-1.2.6-Setup.exe)
-- [Portabel version (ZIP)](https://github.com/mistrosss/headmouse-manager-downloads/releases/download/v1.2.6/HeadMouseManager-1.2.6-portable-win-x64.zip)
-- [Kom igång](https://github.com/mistrosss/headmouse-manager-downloads/releases/download/v1.2.6/Kom-igang.txt)
-- [SHA-256-kontrollsummor](https://github.com/mistrosss/headmouse-manager-downloads/releases/download/v1.2.6/SHA256SUMS.txt)
+- [Ladda ner installationsfilen för Windows x64](https://github.com/mistrosss/headmouse-manager-downloads/releases/download/v1.2.7/HeadMouseManager-1.2.7-Setup.exe)
+- [Portabel version (ZIP)](https://github.com/mistrosss/headmouse-manager-downloads/releases/download/v1.2.7/HeadMouseManager-1.2.7-portable-win-x64.zip)
+- [Kom igång](https://github.com/mistrosss/headmouse-manager-downloads/releases/download/v1.2.7/Kom-igang.txt)
+- [SHA-256-kontrollsummor](https://github.com/mistrosss/headmouse-manager-downloads/releases/download/v1.2.7/SHA256SUMS.txt)
 
 Programmet låter två USB-huvudmöss styra varsin skärm och kan köra i bakgrunden med en ikon vid klockan. Installationsfilen innehåller .NET och kräver inga extra drivrutiner. En vanlig reservmus är valfri.
 
-I version 1.2.6 kan du markera **Håll Comfort-tangentbordet synligt** på fliken **Skärmtangentbord**. Det valda Comfort-tangentbordet visas igen om det döljs eller minimeras, även när huvudmusstyrningen är pausad.
+I version 1.2.7 behålls bekräftelsen för samma huvudmöss när du byter skärmval. En pågående styrning återupptas automatiskt när två olika anslutna skärmar har valts. Översikten visar vänster, höger och primär skärm. Alternativet **Håll Comfort-tangentbordet synligt** finns kvar på fliken **Skärmtangentbord**.
 
 Programmet förhindrar att små rörelser från en vanlig mus avbryter huvudmusen. Klicka med den vanliga musen för att ta över. Tillfälliga avbrott återansluter till samma huvudmus utan ett nytt aktiveringsklick; manuella pauser respekteras.
 
@@ -19,7 +19,7 @@ Välj Windows skärmtangentbord eller ett redan öppet tangentbordsfönster i fl
 
 Välj enheter och skärmar och genomför första provet på varje ny dator. Windows 10 22H2/Windows 11 x64 stöds. Installationsfilen är inte digitalt signerad; Windows kan visa okänd utgivare.
 
-137 kodtester och startprovet passerar. Pekarträffen har verifierats mot det riktiga Comfort-tangentbordet. Den fysiska dragningen med användarens huvudmus är ännu inte verifierad.
+142 kodtester och startprovet passerar. Pekarträffen har verifierats mot det riktiga Comfort-tangentbordet. Den fysiska dragningen med användarens huvudmus är ännu inte verifierad.
 
 Övriga instruktioner finns på [pawu.se/headmouse-manager](https://pawu.se/headmouse-manager/). Använd länkarna ovan för den senaste versionen på GitHub.
 
